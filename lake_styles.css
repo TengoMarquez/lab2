@@ -1,0 +1,120 @@
+﻿@charset "utf-8";
+
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author:Yu Xinzhe
+   Date:2025/9/30
+   
+   Filename: lake_styles.css
+
+*/
+/* Fonts */
+@font-face {
+   font-family: 'cac_champagne';
+   src: url('cac_champagne.woff') format('woff'),
+        url('cac_champagne.ttf') format('truetype');
+}
+
+@font-face {
+   font-family: 'DobkinPlain';
+   src: url('DobkinPlain.woff') format('woff'),
+        url('DobkinPlain.ttf') format('truetype');
+}
+
+/* Base styles */
+body {
+  background-color: #1e1c1c;
+  color: #f3f1f1;
+  margin: 0;
+  padding: 0; /* reset */
+}
+
+/* Header / navigation */
+header { background-color: #6A1B9A; }
+
+header nav {
+  background-color: rgba(106, 27, 154, 0.8);
+  padding: 10px 0;
+}
+
+header nav ul > li { list-style-type: none; margin: 0 10px; }
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+}
+
+a { color: #FF66B2; }
+
+header nav a:hover { background-color: rgba(255,255,255,0.3); }
+
+#leftcol { padding: 0px; }
+
+#leftcol h1 {
+   font-family: 'cac_champagne', cursive;
+   font-weight: 400;
+   font-size: 60px;
+   color: #ffffff;
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+
+#rightcol h2 {
+   font-family: 'cac_champagne', cursive;
+   color: #fffafa;
+   margin-bottom: 15px;
+}
+
+#leftcol p { line-height: 1.5; margin: 10px 0; }
+
+#leftcol img { width: 100%; margin-bottom: 20px; }
+
+/* Asides */
+aside { background-color: #9c9c1c; padding: 15px; margin: 10px 0; }
+
+aside h1 { color: #f7f6f8; margin-top: 0; }
+.aside-notes { background-color: #cb5f5f; color: #f7f6f8; }
+aside h2 { color: #f7f6f8; margin-top: 0; font-size: 16px; }
+aside h3 { color: #f7f6f8; margin-top: 0; text-align: center; }
+
+aside ul { list-style-type: square; padding-left: 20px; }
+aside ul > li { margin-bottom: 10px; }
+
+
+
+/* Right column */
+#rightcol { background-color: #6c1b8a; padding: 20px; width: 100%; }
+
+
+
+ #rightcol nav ul { list-style-type: none; padding: 0; }
+
+#rightcol nav ul > li a {
+  color: #938a8a;
+  text-decoration: none;
+  font-size: small;
+  padding: 5px;
+}
+
+#rightcol nav ul > li a:hover { background-color: rgba(255,255,255,0.5); }
+
+
+
+/* Blockquote */
+blockquote { font-family: DobkinPlain; font-size: 24px; color: violet; }
+
+/* Footer */
+footer {
+  background-color: #edbb98;
+  text-align: center;
+  padding: 10px;
+  color: #333333;
+  clear: both;
+}
+
+footer::after { content: " © 2025"; font-size: 0.8em; }
